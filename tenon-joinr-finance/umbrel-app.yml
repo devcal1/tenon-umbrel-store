@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-finance
 category: finance
 name: Joinr Finance
-version: '1.4.0'
+version: '1.4.1'
 tagline: 'Personal wealth tracker: net worth, investments, cash flow, super and FIRE'
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-finance/icon.svg
@@ -70,16 +70,13 @@ description: >-
   **Install the Joinr Registry app first.** This app's image is built on this server and served
   to Umbrel by that app; Install and Update fail while it is stopped.
 releaseNotes: >-
-  **1.4.0: the phone app can update itself from the Umbrel.** The phone app (1.2.0 and later)
-  asks this server for a newer version when it is opened and when you refresh, shows a one-line
-  banner on Today, and installs the update only when you tap Install and confirm Android's own
-  dialog; it refuses any update not signed with the same key as the app on the phone. An update
-  is published from the PC with a helper over SSH (`pnpm android:publish` in the joinr-fin
-  repository), which places the APK and its details in this app's data folder (data/apk); the
-  server only reads them and has no upload of its own. Settings → Phone shows the version on offer
-  and tags each paired phone. The phone app 1.1.0 keeps working unchanged and needs one install of
-  1.2.0 from the PC to start updating itself. Nothing changes in the database (no migration), so
-  no pre-update backup is taken and going back to 1.3.0 is safe.
+  **1.4.1: denser web pages.** More fits on a wide screen without scrolling sideways. Settings
+  has one Save bar for the whole page. Property shows the loan facts beside its charts. The
+  investment pages show six summary tiles across, with the allocation beside the holdings on wide
+  screens. Net Worth, Cash and Budget use two or three columns on wide screens, and Cash groups
+  its accounts in one table beside the balance history. Narrow screens and the phone app are
+  unchanged. Nothing changes in the database (no migration), so no pre-update backup is taken and
+  going back to 1.4.0 is safe.
 developer: Tenon
 website: https://github.com/devcal1/joinr-fin
 dependencies: []

@@ -38,7 +38,7 @@ services:
       - finance
 
   app:
-    image: 127.0.0.1:4930/joinr-finance:1.4.0@sha256:87996c440229224a87eacbbe8e6d05f174e0d4f1ed7a4a93bb4144c12f76a8a5
+    image: 127.0.0.1:4930/joinr-finance:1.4.1@sha256:b5a50486096d570b425704ee884a1fc3049041cdd83b5b1e25c2793e1fea7a90
     restart: on-failure
     # A real init as PID 1, so SIGTERM reaches Node and the server closes SQLite cleanly.
     init: true
