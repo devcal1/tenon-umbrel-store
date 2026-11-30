@@ -20,7 +20,7 @@ manifestVersion: 1
 id: tenon-joinr-setouts-dev
 category: developer
 name: Joinr Setouts Dev
-version: '0.3.0'
+version: '0.12.0'
 tagline: Development build of Joinr Setouts
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-setouts-dev/icon.svg
@@ -36,9 +36,10 @@ description: >-
   **HTTPS and login:** it opens over HTTPS, using Umbrel's own certificate; the browser may warn
   until the Umbrel certificate is installed on the device. Umbrel's login is switched off in front
   of it because the app will do its own sign-in, and the "Require Umbrel login" toggle in umbrelOS
-  must stay off. Until sign-in is built, anyone on the workshop network can open it.
+  must stay off. Connecting it to Joinr the first time needs the password umbrelOS shows for this
+  app.
 releaseNotes: >-
-  Two spikes to try: a 40-cabinet kitchen in the 3D view (add /?demo=kitchen&cabinets=40 to the address) and live editing of one job from two browsers (/sync-demo). No sign-in yet.
+  Sign-in through a stand-in Joinr service (the real Joinr link comes later): connecting the app the first time needs the password umbrelOS shows for it. Jobs, rooms drawn on screen, base, wall and tall cabinets with doors, drawers, fillers and panels, worktops and plinths, the cabinet list, Plan, Elevation and 3D views with Split view, sizing and placing, standards and library admin, and design warnings. Jobs made by earlier versions are not opened.
 developer: Tenon
 website: https://github.com/devcal1/tenon-setouts
 dependencies: []
@@ -55,6 +56,11 @@ port: 4935
 requiresHttps: true
 gallery: []
 path: ''
+# With `deterministicPassword: true` umbrelOS generates the password, shows it to the Umbrel's owner,
+# and hands it to the compose file as `$APP_PASSWORD`. Setouts uses it as the setup code that
+# connecting the server to Joinr for the first time needs (tenon-setouts
+# docs/build/stages/S1.2/1.2.md, section 2.4). `defaultPassword` stays blank; it is not `$APP_SEED`.
+deterministicPassword: true
 defaultUsername: ''
 defaultPassword: ''
 submitter: Tenon
