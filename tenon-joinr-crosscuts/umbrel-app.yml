@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: '0.2.28'
+version: "0.2.29"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,9 +43,8 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  Admin: a new Employees page with every detail from the Employee Details form, qualifications with
-  expiry alerts, an add-only admin log and documents. Admins edit, Accounts reads; tax file and bank
-  numbers stay hidden until Show, and each Show is logged. Database migration 069 (additive).
+  Supplier accounts: Paid, REC, MYOB and Total changes now ask to confirm; paid lines are greyed out;
+  each month can be minimised to a small tile; Previous and Next month sit at the sides of the page.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
