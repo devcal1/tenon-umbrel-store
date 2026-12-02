@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.29"
+version: "0.2.30"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,8 +43,9 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  Supplier accounts: Paid, REC, MYOB and Total changes now ask to confirm; paid lines are greyed out;
-  each month can be minimised to a small tile; Previous and Next month sit at the sides of the page.
+  Light mode: each person can switch between Dark and Light from the menu under their name; Dark stays
+  the default and printing never changes. Supplier accounts: REC only (the MYOB tick is gone); N/A lines
+  are greyed like Paid and left out of the Statements total; the Total box shows in full.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
