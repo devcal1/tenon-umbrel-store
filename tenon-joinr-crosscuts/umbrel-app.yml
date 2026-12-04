@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.30"
+version: "0.2.32"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,9 +43,12 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  Light mode: each person can switch between Dark and Light from the menu under their name; Dark stays
-  the default and printing never changes. Supplier accounts: REC only (the MYOB tick is gone); N/A lines
-  are greyed like Paid and left out of the Statements total; the Total box shows in full.
+  Teal mode: a third look (lavender with teal) next to Dark and Light in the menu under your name.
+  Slimmer menus: the Ordering and Projects message boards are hidden (clicking Projects opens the
+  Projects dashboard and Intake); Pipeline is under Projects only; Benchtops is a tile on Projects >
+  Tools; the Drawer order and Paint order pages are gone. New Ordering > Edge stocktake (its own list,
+  starts empty). Supplier accounts: a note gives the line an orange edge and shows on hover; files
+  get a FILE tag; MISSING sits in the Total box.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
