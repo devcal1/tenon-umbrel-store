@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.33"
+version: "0.2.35"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,11 +43,12 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  Job merge: the board's Add job box now searches as you type (job name, number, quote number,
-  client, address) and lists open Joinr quotes, with Create new job last; To start reuses a picked
-  job. On a job page, Merge into another job moves everything across and deletes the duplicate, and
-  Link to Joinr quote attaches a quote so it joins this job when won. Projects > Jobs shows Possible
-  duplicates to merge, link or dismiss.
+  New dashboard: routines down the left in a fixed order (morning check, stock and board counts,
+  pay run review, invoice round-up, statements, your recurring tasks), each showing done, due or
+  overdue; then Yesterday, Today and Tomorrow (working days) with what was left undone, today's
+  timed and untimed work, and what's coming. Employees: Add employee is now the only way to add a
+  person (with Also put on the board); Merge into another file joins duplicates; Archive and
+  Restore; Possible duplicates on the list. Workers picks from Employees.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
