@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.35"
+version: "0.2.36"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,12 +43,9 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  New dashboard: routines down the left in a fixed order (morning check, stock and board counts,
-  pay run review, invoice round-up, statements, your recurring tasks), each showing done, due or
-  overdue; then Yesterday, Today and Tomorrow (working days) with what was left undone, today's
-  timed and untimed work, and what's coming. Employees: Add employee is now the only way to add a
-  person (with Also put on the board); Merge into another file joins duplicates; Archive and
-  Restore; Possible duplicates on the list. Workers picks from Employees.
+  Dashboard columns now widen with the window, so a wide screen shows less empty space. Each job
+  page has a stage line with every pipeline stage: click a stage, confirm, and the job moves, with
+  the change (from, to, who and when) recorded in the audit trail and a Stage history link.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
