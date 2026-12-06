@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.36"
+version: "0.2.37"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,9 +43,12 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  Dashboard columns now widen with the window, so a wide screen shows less empty space. Each job
-  page has a stage line with every pipeline stage: click a stage, confirm, and the job moves, with
-  the change (from, to, who and when) recorded in the audit trail and a Stage history link.
+  New Accounts > Invoices page: jobs held up waiting for an invoice come first, then what is coming
+  up and what is waiting for payment. Sending an invoice (email or Mark sent) now moves its job to
+  the next stage. Each job has its own invoice split (default 10% at Won, 50% at Ordering, 40% plus
+  extras at Complete), set with a split bar on the job page or the Invoices page; the default for
+  new jobs is in Invoices > Settings. Every job also shows a % complete that fills as it moves
+  through the stages; the stage percentages are on Admin > Users and settings.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
