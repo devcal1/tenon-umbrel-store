@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.37"
+version: "0.2.38"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,12 +43,12 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  New Accounts > Invoices page: jobs held up waiting for an invoice come first, then what is coming
-  up and what is waiting for payment. Sending an invoice (email or Mark sent) now moves its job to
-  the next stage. Each job has its own invoice split (default 10% at Won, 50% at Ordering, 40% plus
-  extras at Complete), set with a split bar on the job page or the Invoices page; the default for
-  new jobs is in Invoices > Settings. Every job also shows a % complete that fills as it moves
-  through the stages; the stage percentages are on Admin > Users and settings.
+  New Ordering helper (Claude): press ASK ORDERING on Orders, Deliveries or Stock order to ask about
+  jobs, order lines, deliveries and stock, or to ask for a change. Every change comes back as a card
+  to confirm (remove, cancel and mark ordered need CONFIRM typed); requests from people without the
+  key go to Todd as suggestions. It stays on ordering work and never sees pay, employees, alarm codes
+  or loans. Turn it on in Users > Department helpers with a Claude API key and a monthly cap. The
+  Ordering handbook it works from is on its own page; only the owner edits it.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
