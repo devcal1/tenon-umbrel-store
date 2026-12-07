@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.39"
+version: "0.2.40"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,11 +43,10 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  The helper is now on every page (except Board and Workers): a HELPER tab on the right edge opens
-  and closes it, and the chat carries on as you move around. Drag the chat's left edge to make it
-  wider. It now covers Projects too: where each job stands, past jobs, project steps and check
-  measures, materials and hardware, the project owner and moving a job's stage (CONFIRM typed).
-  There's a separate Projects handbook beside the Ordering one. A backup is taken before the update.
+  The helper can now look after your planner: ask it to book an event, set a reminder ("remind me
+  Friday at 2 to ring the supplier"), see what's on, change an event or its reminder, or cancel one
+  date or a whole repeating series (CONFIRM typed). It puts up a card for you to confirm. New
+  events go on your own Personal layer unless you name another. No database change.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
