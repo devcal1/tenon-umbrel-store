@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.38"
+version: "0.2.39"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,12 +43,11 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  New Ordering helper (Claude): press ASK ORDERING on Orders, Deliveries or Stock order to ask about
-  jobs, order lines, deliveries and stock, or to ask for a change. Every change comes back as a card
-  to confirm (remove, cancel and mark ordered need CONFIRM typed); requests from people without the
-  key go to Todd as suggestions. It stays on ordering work and never sees pay, employees, alarm codes
-  or loans. Turn it on in Users > Department helpers with a Claude API key and a monthly cap. The
-  Ordering handbook it works from is on its own page; only the owner edits it.
+  The helper is now on every page (except Board and Workers): a HELPER tab on the right edge opens
+  and closes it, and the chat carries on as you move around. Drag the chat's left edge to make it
+  wider. It now covers Projects too: where each job stands, past jobs, project steps and check
+  measures, materials and hardware, the project owner and moving a job's stage (CONFIRM typed).
+  There's a separate Projects handbook beside the Ordering one. A backup is taken before the update.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
