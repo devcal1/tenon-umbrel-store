@@ -20,7 +20,7 @@ manifestVersion: 1
 id: tenon-joinr-setouts-dev
 category: developer
 name: Joinr Setouts Dev
-version: '0.15.0'
+version: '0.17.0'
 tagline: Development build of Joinr Setouts
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-setouts-dev/icon.svg
@@ -39,7 +39,7 @@ description: >-
   must stay off. Connecting it to Joinr the first time needs the password umbrelOS shows for this
   app.
 releaseNotes: >-
-  Version 0.15.0. Sign-in through a stand-in Joinr service (the real Joinr link comes later): connecting the app the first time needs the password umbrelOS shows for it. New since 0.12.0: finishes and decors, robes, vanities and laundries, two people in one job, room details (bulkheads, raked ceilings, services points) and appliances with worktop cut-outs and clearance warnings. Jobs, rooms drawn on screen, base, wall and tall cabinets, worktops and plinths, the cabinet list, Plan, Elevation, 3D and Split views, standards and library admin, and design warnings. Jobs saved by 0.12.0 are upgraded when opened.
+  Version 0.17.0. Sign-in now goes through the real Joinr: connect the app with a Joinr owner account; the first connection still needs the password umbrelOS shows for it. The stand-in Joinr and its example jobs are gone; the old connection is reset at the first start, and jobs stay on disk. New since 0.15.0: the phase 1 parity trial and its fixes, Export and Import job file, W A S D in 3D, gap highlighting in Plan, Elevation and Split, and the arrow move panel (docked, floating and in Edit) with the arrow keys.
 developer: Tenon
 website: https://github.com/devcal1/tenon-setouts
 dependencies: []

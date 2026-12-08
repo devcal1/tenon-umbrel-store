@@ -25,17 +25,15 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/devcal1/tenon-joinr-setouts:0.15.0@sha256:b7d0eedefdababfaeb670cfed58ae03c16b0dc62f9e879463f2e9baae1842b16
+    image: ghcr.io/devcal1/tenon-joinr-setouts:0.17.0@sha256:70aa412018ae42640fe2d49fabbc0eb979ea88877e573b0cf780ff00eb2b8bf9
     restart: on-failure
     environment:
       # The setup code: the password umbrelOS shows for this app (deterministicPassword in
       # umbrel-app.yml). Asked for only to connect a server that has no Joinr connection yet.
       SETOUTS_SETUP_CODE: $APP_PASSWORD
-      # The Umbrel app id. The stand-in Joinr service mounts only for this dev id.
+      # The Umbrel app id. Separate from the real app's id, so its data is separate.
       SETOUTS_APP_ID: tenon-joinr-setouts-dev
-      # Mounts the stand-in Joinr service under /__fake-joinr (the real Joinr side is not built yet).
-      # Exactly `on`: any other value refuses to start. Never set in the real app's compose.
-      SETOUTS_FAKE_JOINR: "on"
+      # No SETOUTS_FAKE_JOINR: sign-in goes to the real Joinr at https://app.joinr.com.au (since 0.17.0).
     # The server keeps everything under /data. The `data/` skeleton beside this file is rsynced into
     # app-data as uid 1000 before the container first starts (dropping the .gitkeep files), and the
     # image runs as uid 1000 (the `node` user), so it can write there. One directory mount, never a
