@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.42"
+version: "0.2.43"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,12 +43,12 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  Joinr revision guard: each job shows which Joinr revision it was built from. When a different
-  revision is won, or the quote is no longer won (or was revised), the job shows an orange OUT OF
-  STEP banner and ordering and invoicing stop until someone presses Use revision N, which brings
-  in the new value, Materials and drawers. Admins can go ahead anyway with a reason. The project
-  manager and order managers get a bell. Accepts Joinr's new cancelled status. Database change
-  (additive), backed up first.
+  Orders & materials revamp: a job's Orders & materials tab is now four status lanes (Needs a
+  person, To order by supplier, Ordered by PO with overdue first, In), with Mark ordered and
+  Receive on the lanes; lines typed into Orders sit in an Added by hand group. New owner-only
+  Admin > Catalogue filter switches each Joinr catalogue item on or off as an order line. Drawers
+  from new quotes are ordinary material lines, and old drawer grid lines can be marked ordered.
+  Database change (additive), backed up first.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
