@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.41"
+version: "0.2.42"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,12 +43,12 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  Monday Ordering digest: every Monday from 7:00 the Ordering helper sums up what needs ordering,
-  overdue and this week's deliveries, ordered lines with no date, jobs ready for install dates and
-  the stock count. Order managers get a bell, the Ordering channel gets a post with an Open digest
-  button, and the figures sit on a digest page. Nothing is sent when there's nothing to report or
-  the helpers are off. Preview and Send now are on the Users page. Database change (additive),
-  backed up first.
+  Joinr revision guard: each job shows which Joinr revision it was built from. When a different
+  revision is won, or the quote is no longer won (or was revised), the job shows an orange OUT OF
+  STEP banner and ordering and invoicing stop until someone presses Use revision N, which brings
+  in the new value, Materials and drawers. Admins can go ahead anyway with a reason. The project
+  manager and order managers get a bell. Accepts Joinr's new cancelled status. Database change
+  (additive), backed up first.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
