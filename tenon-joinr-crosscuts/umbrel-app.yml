@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.44"
+version: "0.2.47"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,12 +43,11 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  Send to order card: a big button on a job's Orders & materials tab opens a check list of every
-  line, to fill in colours and details before it goes to Orders. Save keeps unfinished work; Save &
-  send creates the job's order card once every ticked line has a supplier, a quantity and, where it
-  needs one, a colour. Lines not ordered yet can still be changed there afterwards. Order lines and
-  supplier orders now show the quantity in the Qty column, without unit or brand. No database
-  change.
+  Dashboard: Received, Done and Paid buttons on your lines, each with an Undo until the end of the
+  day, and the jobs from the schedule board in the bottom half of each day. Projects: Cancel job,
+  Complete and Archive buttons on every job, each asking first and listing what is left behind, with
+  an Undo. A cancelled job shows as Cancelled with its reason. Supplier accounts: a Reconciled tick
+  on individual invoices. Three small database additions; the database is backed up first.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
