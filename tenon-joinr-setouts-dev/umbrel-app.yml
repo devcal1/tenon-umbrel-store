@@ -20,7 +20,7 @@ manifestVersion: 1
 id: tenon-joinr-setouts-dev
 category: developer
 name: Joinr Setouts Dev
-version: '0.18.0'
+version: '0.19.0'
 tagline: Development build of Joinr Setouts
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-setouts-dev/icon.svg
@@ -39,7 +39,7 @@ description: >-
   must stay off. Connecting it to Joinr the first time needs the password umbrelOS shows for this
   app.
 releaseNotes: >-
-  Version 0.18.0. Sign-in hardening: a server left showing "Can't reach Joinr" now checks Joinr again before giving up, and signed-out sessions are revoked properly. Finishes are in the Edit panel. The drawing engine (elevations, plans, sections, cabinet details) is built but not yet in the app; drawings and packs arrive in 0.19.0. Data and connection carry over.
+  Version 0.19.0. Drawing packs: workshop, builder, client and trade packs as PDF, built on the server with the workshop's letterhead, ticked and rebuilt on the Drawings tab, with notes typed beside a drawing. Sheets choose their own scale. The laminate top is 33 mm (standards revision 11). Jobs and job files from 0.15.0 to 0.18.0 cannot be opened in 0.19.0: they stay listed as "Earlier version" and nothing is deleted. This update is one way: 0.18.0 cannot read the data once 0.19.0 has opened it.
 developer: Tenon
 website: https://github.com/devcal1/tenon-setouts
 dependencies: []
