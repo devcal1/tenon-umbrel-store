@@ -20,7 +20,7 @@ services:
       - scooch
 
   api:
-    image: 127.0.0.1:4930/scooch:0.3.0@sha256:c1275ca860cd1de1e5f15cc638a8a06e7103714f936ae7e59b415d3a8cdfb932
+    image: 127.0.0.1:4930/scooch:0.3.1@sha256:07567c3e0cffd583310612a4f4029b134daf0ceb5acd18368b50d9642710ad75
     restart: on-failure
     stop_grace_period: 30s
     user: '1000:1000'
