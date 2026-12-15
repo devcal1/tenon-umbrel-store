@@ -33,3 +33,9 @@ tenon-joinr-crosscuts/data/**
 tenon-ajd-design-manager/data/**
 !tenon-ajd-design-manager/data/**/
 !tenon-ajd-design-manager/data/**/.gitkeep
+
+# The same rule for Scooch, whose data directory on a machine that runs it holds the booth database
+# and every guest photo. Directories and their .gitkeep files only.
+tenon-scooch/data/**
+!tenon-scooch/data/**/
+!tenon-scooch/data/**/.gitkeep

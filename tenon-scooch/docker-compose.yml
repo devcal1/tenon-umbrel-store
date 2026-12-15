@@ -1,0 +1,63 @@
+# Scooch: photo booth server (API + admin portal) and its Postgres.
+#
+# The api image line and `version:` in umbrel-app.yml are written together by tenon-booth's
+# infra/umbrel/release.sh. The image is built on the dev PC and pushed over SSH to the registry the
+# Joinr Registry app serves on this server's loopback (127.0.0.1:4930), so THAT APP MUST BE RUNNING
+# before you click Install or Update.
+
+version: '3.7'
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: tenon-scooch_api_1
+      APP_PORT: 8640
+      # Only the booth API (each booth has its own revocable key) and the health check skip Umbrel's
+      # login. The portal and /admin have NO login of their own: never widen this list.
+      PROXY_AUTH_WHITELIST: "/v1/*,/health"
+    networks:
+      - default
+      - scooch
+
+  api:
+    image: 127.0.0.1:4930/scooch:0.2.0@sha256:546f042a4735f585f696f9ae5d187956c4afaa7bf489fe778101575755addb7b
+    restart: on-failure
+    stop_grace_period: 30s
+    user: '1000:1000'
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://scooch:${APP_PASSWORD}@db:5432/scooch
+      # Safe only because of the private network below: app_proxy, behind Umbrel's login, is the
+      # one way in.
+      ADMIN_AUTH: umbrel
+      HEARTBEAT_SECONDS: '60'
+    volumes:
+      - ${APP_DATA_DIR}/data/photos:/data/photos
+    # NOT on Umbrel's shared network, or any other app's container could call /admin with no login.
+    networks:
+      - scooch
+
+  db:
+    image: postgres:17-alpine@sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67
+    restart: on-failure
+    stop_grace_period: 1m
+    environment:
+      POSTGRES_USER: scooch
+      POSTGRES_DB: scooch
+      POSTGRES_PASSWORD: ${APP_PASSWORD}
+      # A subfolder, so nothing else in the mounted folder can stop the first start.
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - ${APP_DATA_DIR}/data/postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD', 'pg_isready', '-U', 'scooch', '-h', '127.0.0.1']
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    networks:
+      - scooch
+
+networks:
+  scooch: {}

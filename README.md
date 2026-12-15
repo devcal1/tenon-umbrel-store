@@ -1,8 +1,8 @@
 # Tenon — Umbrel community app store
 
 A private-use [Umbrel](https://umbrel.com) community app store holding the apps Tenon runs on its
-own hardware. It contains six apps: **Joinr Backup**, **Joinr Registry**, **Joinr Finance**,
-**Joinr Crosscuts**, **AJD Design Manager** and **Joinr Setouts Dev**.
+own hardware. It contains seven apps: **Joinr Backup**, **Joinr Registry**, **Joinr Finance**,
+**Joinr Crosscuts**, **AJD Design Manager**, **Joinr Setouts Dev** and **Scooch**.
 
 ## ⚠️ Read this first
 
@@ -25,10 +25,12 @@ uninstalled — no prompt, no undo:
   the marker recording the app's first start. Losing them costs nothing that matters yet — a
   reinstall writes both again, with a new first-start date — but it is still a deletion, and it
   will matter once the app keeps real work.
+- **Scooch**: the photo booth database **and every guest photo**. Copy the app's data folder
+  somewhere that is not this server before you uninstall it.
 
 For the same reason, **the store id (`tenon`) and every app id (`tenon-joinr-backup`,
 `tenon-joinr-registry`, `tenon-joinr-finance`, `tenon-joinr-crosscuts`,
-`tenon-ajd-design-manager`, `tenon-joinr-setouts-dev`) are permanent**. Umbrel prefixes every
+`tenon-ajd-design-manager`, `tenon-joinr-setouts-dev`, `tenon-scooch`) are permanent**. Umbrel prefixes every
 community app's id with its store's id and treats a change to either as uninstall-and-reinstall.
 Renaming one line in this repository would destroy that app's data. The id `tenon-joinr-setouts`
 is reserved for the real Joinr Setouts app, which is not in this store yet; the dev app's id is
@@ -192,6 +194,20 @@ digest.
 - **Data:** `data/` holds `schema-version.json` and `first-start.json`, both written on first
   start. ⚠️ Uninstalling the app deletes it (see above); today that loses only those two files.
 
+### Scooch
+
+**Scooch** is the server behind the Scooch photo booths: the booth API, the admin portal, Postgres
+and the guest photos. Its source is the public [tenon-booth](https://github.com/devcal1/tenon-booth)
+repository.
+
+- **Access:** the portal has no login of its own, so Umbrel's per-app **Require Umbrel login** must
+  stay **on**. Only `/v1/*` (the booth API, where each booth has its own key) and `/health` skip it.
+  The app sits on a private Docker network that only Umbrel's app proxy joins.
+- **Where the image comes from:** built on the dev PC and pushed over SSH to the Joinr Registry app
+  on loopback, so that app must be running before you click Install or Update. Release with
+  tenon-booth's `infra/umbrel/release.sh`.
+- **Data:** `data/postgres` and `data/photos`. ⚠️ Uninstalling the app deletes both (see above).
+
 ## Ports
 
 | Port | App | Notes |
@@ -202,6 +218,7 @@ digest.
 | 4933 | Joinr Crosscuts | through Umbrel's app proxy; its own login |
 | 4934 | AJD Design Manager | through Umbrel's app proxy; its own login |
 | 4935 | Joinr Setouts Dev | through Umbrel's app proxy, over HTTPS; no login yet |
+| 8640 | Scooch | through Umbrel's app proxy; `/v1/*` and `/health` skip the login |
 
 Each was checked against every app manifest of every app store on the device and against the
 host's listeners; joinr-fin's release script re-checks 4930 and 4932 before every release. 4933

@@ -1,0 +1,46 @@
+# THIS `id` IS PERMANENT: see umbrel-app-store.yml. Changing it makes Umbrel uninstall the app and
+# delete its data (the booth database and every guest photo).
+# `version:` is written by tenon-booth's infra/umbrel/release.sh, with the image line.
+manifestVersion: 1
+id: tenon-scooch
+category: files
+name: Scooch
+version: '0.2.0'
+tagline: 'Photo booth server: booths, venues, prices and photos'
+icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-scooch/icon.svg
+description: >-
+  The server behind the Scooch photo booths. The admin portal shows every booth's health (online,
+  printer, paper left, battery), connects new booths with a one-time code, and sets venues, prices,
+  events and staff PINs. Booths send their sessions and photos here.
+
+
+  ⚠️ **UNINSTALLING THIS APP DELETES ITS DATABASE AND EVERY GUEST PHOTO.** Umbrel removes an app's
+  data directory when the app is uninstalled, without asking. Copy the data folder somewhere else
+  first.
+
+
+  **Access:** the portal has no login of its own. Umbrel's login stays in front of it, so keep
+  **Require Umbrel login** switched on. Only the booth API under /v1/ and the health check skip it;
+  each booth has its own key, which the portal can cut off.
+
+
+  **Photos** are deleted after the number of days set for each venue (30 unless changed).
+
+
+  **Install the Joinr Registry app first.** This app's image is served to Umbrel by that app;
+  Install and Update fail while it is stopped.
+releaseNotes: >-
+  First release as an Umbrel app, with the admin portal.
+developer: Tenon
+website: https://github.com/devcal1/tenon-booth
+dependencies: []
+repo: https://github.com/devcal1/tenon-booth
+support: https://github.com/devcal1/tenon-booth/issues
+# Booths have this port saved in their server address: changing it disconnects every booth.
+port: 8640
+gallery: []
+path: ''
+defaultUsername: ''
+defaultPassword: ''
+submitter: Tenon
+submission: https://github.com/devcal1/tenon-umbrel-store
