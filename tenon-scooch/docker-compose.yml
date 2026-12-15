@@ -21,7 +21,7 @@ services:
       - scooch
 
   api:
-    image: 127.0.0.1:4930/scooch:0.6.0@sha256:800e9aa9bf0878fbc89f70c822e95c2fd362c970958b2d159d6fb03a0cf54b3e
+    image: 127.0.0.1:4930/scooch:0.6.1@sha256:0317e3051c3b9e0a6e913c312b996df7df0df902ff5469b60b5818d7ddb22eba
     restart: on-failure
     stop_grace_period: 30s
     user: '1000:1000'
@@ -34,7 +34,7 @@ services:
       # one way in.
       ADMIN_AUTH: umbrel
       HEARTBEAT_SECONDS: '60'
-      # The tunnel's entrance: the booth API only, no portal and no /admin.
+      # The tunnel's entrance: the booth API and the phone app (own keys), never /admin.
       PUBLIC_PORT: '8641'
       # The nightly backup runs at 02:45 in this zone.
       TZ: Australia/Sydney
@@ -49,7 +49,7 @@ services:
       - scooch
       - edge
 
-  # Public https address for booths at venues (Cloudflare Tunnel, no router ports opened). Its key and
+  # Public https address for booths at venues and the admin phone app (Cloudflare Tunnel, no router ports opened). Its key and
   # rules are placed in data/tunnel by tenon-booth's infra/umbrel/tunnel-setup.sh, never by this
   # repository. Until that has run, this container just stops and retries; nothing else is affected.
   tunnel:
