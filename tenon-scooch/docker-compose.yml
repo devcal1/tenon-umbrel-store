@@ -12,15 +12,16 @@ services:
     environment:
       APP_HOST: tenon-scooch_api_1
       APP_PORT: 8640
-      # Only the booth API (each booth has its own revocable key) and the health check skip Umbrel's
+      # Only the booth API (each booth has its own revocable key), the admin phone app under /app
+      # (each phone has its own revocable key, checked by the API) and the health check skip Umbrel's
       # login. The portal and /admin have NO login of their own: never widen this list.
-      PROXY_AUTH_WHITELIST: "/v1/*,/health"
+      PROXY_AUTH_WHITELIST: "/v1/*,/health,/app/*"
     networks:
       - default
       - scooch
 
   api:
-    image: 127.0.0.1:4930/scooch:0.5.1@sha256:0fd7c3af7a19f895451f4f77eba38b9fd4a737890027fb73f7820e9cc7908f64
+    image: 127.0.0.1:4930/scooch:0.6.0@sha256:800e9aa9bf0878fbc89f70c822e95c2fd362c970958b2d159d6fb03a0cf54b3e
     restart: on-failure
     stop_grace_period: 30s
     user: '1000:1000'

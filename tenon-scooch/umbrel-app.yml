@@ -5,7 +5,7 @@ manifestVersion: 1
 id: tenon-scooch
 category: files
 name: Scooch
-version: '0.5.1'
+version: '0.6.0'
 tagline: 'Photo booth server: booths, venues, prices and photos'
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-scooch/icon.svg
 description: >-
@@ -20,8 +20,9 @@ description: >-
 
 
   **Access:** the portal has no login of its own. Umbrel's login stays in front of it, so keep
-  **Require Umbrel login** switched on. Only the booth API under /v1/ and the health check skip it;
-  each booth has its own key, which the portal can cut off.
+  **Require Umbrel login** switched on. Only the booth API under /v1/, the Scooch Admin phone app
+  under /app/ and the health check skip it; each booth and phone has its own key, which the portal
+  can cut off.
 
 
   **Photos** are deleted after the number of days set for each venue (30 unless changed).
@@ -30,8 +31,8 @@ description: >-
   **Install the Joinr Registry app first.** This app's image is served to Umbrel by that app;
   Install and Update fail while it is stopped.
 releaseNotes: >-
-  A small public status page (/v1/status) so an outside watcher can warn you when the server, its
-  backups or its disk need attention. It says only whether each is ok.
+  The Scooch Admin phone app can sign in. Add your phone under Phones in the portal to get a one-time
+  code, and cut it off there if it is lost. The app works on your own network or Tailscale only.
 developer: Tenon
 website: https://github.com/devcal1/tenon-booth
 dependencies: []
