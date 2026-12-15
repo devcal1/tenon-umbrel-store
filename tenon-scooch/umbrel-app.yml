@@ -5,7 +5,7 @@ manifestVersion: 1
 id: tenon-scooch
 category: files
 name: Scooch
-version: '0.2.0'
+version: '0.3.0'
 tagline: 'Photo booth server: booths, venues, prices and photos'
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-scooch/icon.svg
 description: >-
@@ -15,8 +15,8 @@ description: >-
 
 
   ⚠️ **UNINSTALLING THIS APP DELETES ITS DATABASE AND EVERY GUEST PHOTO.** Umbrel removes an app's
-  data directory when the app is uninstalled, without asking. Copy the data folder somewhere else
-  first.
+  data directory when the app is uninstalled, without asking. Check that Backups shows a fresh copy
+  on the NAS, and that you have the backup key, first.
 
 
   **Access:** the portal has no login of its own. Umbrel's login stays in front of it, so keep
@@ -30,7 +30,8 @@ description: >-
   **Install the Joinr Registry app first.** This app's image is served to Umbrel by that app;
   Install and Update fail while it is stopped.
 releaseNotes: >-
-  First release as an Umbrel app, with the admin portal.
+  Nightly encrypted backups of the database and guest photos to a NAS, with a Backups page. They
+  start once the set-up in the tenon-booth repository (infra/README.md, Backups) has been run.
 developer: Tenon
 website: https://github.com/devcal1/tenon-booth
 dependencies: []
@@ -44,3 +45,9 @@ defaultUsername: ''
 defaultPassword: ''
 submitter: Tenon
 submission: https://github.com/devcal1/tenon-umbrel-store
+# umbrelOS's own Backups must not carry the backup key and NAS password elsewhere.
+backupIgnore:
+  - data/secrets
+  - data/secrets/*
+  - data/backup
+  - data/backup/*

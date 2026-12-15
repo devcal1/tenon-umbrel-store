@@ -20,7 +20,7 @@ services:
       - scooch
 
   api:
-    image: 127.0.0.1:4930/scooch:0.2.0@sha256:546f042a4735f585f696f9ae5d187956c4afaa7bf489fe778101575755addb7b
+    image: 127.0.0.1:4930/scooch:0.3.0@sha256:c1275ca860cd1de1e5f15cc638a8a06e7103714f936ae7e59b415d3a8cdfb932
     restart: on-failure
     stop_grace_period: 30s
     user: '1000:1000'
@@ -33,8 +33,14 @@ services:
       # one way in.
       ADMIN_AUTH: umbrel
       HEARTBEAT_SECONDS: '60'
+      # The nightly backup runs at 02:45 in this zone.
+      TZ: Australia/Sydney
     volumes:
       - ${APP_DATA_DIR}/data/photos:/data/photos
+      # The encrypted backup repository, and the key and NAS login placed by tenon-booth's
+      # infra/umbrel/backup-setup.sh (never by this repository: it is public).
+      - ${APP_DATA_DIR}/data/backup:/data/backup
+      - ${APP_DATA_DIR}/data/secrets:/data/secrets:ro
     # NOT on Umbrel's shared network, or any other app's container could call /admin with no login.
     networks:
       - scooch

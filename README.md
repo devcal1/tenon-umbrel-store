@@ -206,7 +206,9 @@ repository.
 - **Where the image comes from:** built on the dev PC and pushed over SSH to the Joinr Registry app
   on loopback, so that app must be running before you click Install or Update. Release with
   tenon-booth's `infra/umbrel/release.sh`.
-- **Data:** `data/postgres` and `data/photos`. ⚠️ Uninstalling the app deletes both (see above).
+- **Backups:** nightly, encrypted, to a NAS, once set up (tenon-booth's `infra/README.md`).
+- **Data:** `data/postgres`, `data/photos`, `data/backup` and `data/secrets`. ⚠️ Uninstalling the app
+  deletes all of it (see above).
 
 ## Ports
 
