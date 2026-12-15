@@ -5,7 +5,7 @@ manifestVersion: 1
 id: tenon-scooch
 category: files
 name: Scooch
-version: '0.5.0'
+version: '0.5.1'
 tagline: 'Photo booth server: booths, venues, prices and photos'
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-scooch/icon.svg
 description: >-
@@ -30,9 +30,8 @@ description: >-
   **Install the Joinr Registry app first.** This app's image is served to Umbrel by that app;
   Install and Update fail while it is stopped.
 releaseNotes: >-
-  Booths can reach the server from a venue's Wi-Fi through a Cloudflare Tunnel. Only the booth API is
-  public; this portal is not. The tunnel starts once its set-up in the tenon-booth repository
-  (infra/README.md, Public address) has been run. Nothing else changes until then.
+  A small public status page (/v1/status) so an outside watcher can warn you when the server, its
+  backups or its disk need attention. It says only whether each is ok.
 developer: Tenon
 website: https://github.com/devcal1/tenon-booth
 dependencies: []
