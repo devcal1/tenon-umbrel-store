@@ -33,6 +33,8 @@ services:
       # one way in.
       ADMIN_AUTH: umbrel
       HEARTBEAT_SECONDS: '60'
+      # The tunnel's entrance: the booth API only, no portal and no /admin.
+      PUBLIC_PORT: '8641'
       # The nightly backup runs at 02:45 in this zone.
       TZ: Australia/Sydney
     volumes:
@@ -44,6 +46,21 @@ services:
     # NOT on Umbrel's shared network, or any other app's container could call /admin with no login.
     networks:
       - scooch
+      - edge
+
+  # Public https address for booths at venues (Cloudflare Tunnel, no router ports opened). Its key and
+  # rules are placed in data/tunnel by tenon-booth's infra/umbrel/tunnel-setup.sh, never by this
+  # repository. Until that has run, this container just stops and retries; nothing else is affected.
+  tunnel:
+    image: cloudflare/cloudflared:2026.12.0@sha256:cfe98613e211b393c5dd7dfd7adc4d302a16d87d7601b5f193edf343cc1e0254
+    restart: on-failure
+    user: '1000:1000'
+    command: tunnel --no-autoupdate --config /etc/cloudflared/config.yml run
+    volumes:
+      - ${APP_DATA_DIR}/data/tunnel:/etc/cloudflared:ro
+    # Its own network: it can reach the api container and no database.
+    networks:
+      - edge
 
   db:
     image: postgres:17-alpine@sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67
@@ -67,3 +84,4 @@ services:
 
 networks:
   scooch: {}
+  edge: {}

@@ -52,3 +52,5 @@ backupIgnore:
   - data/secrets/*
   - data/backup
   - data/backup/*
+  - data/tunnel
+  - data/tunnel/*
