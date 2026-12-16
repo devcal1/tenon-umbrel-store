@@ -20,7 +20,7 @@ manifestVersion: 1
 id: tenon-joinr-setouts-dev
 category: developer
 name: Joinr Setouts Dev
-version: '0.21.0'
+version: '0.22.0'
 tagline: Development build of Joinr Setouts
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-setouts-dev/icon.svg
@@ -39,7 +39,7 @@ description: >-
   must stay off. Connecting it to Joinr the first time needs the password umbrelOS shows for this
   app.
 releaseNotes: >-
-  Version 0.21.0. Pricing: the workshop's rate card copied from Joinr, a Pricing tab mapping items to rates, and an indicative price in the top bar. An issued revision's quantities can be sent to Joinr as a quote. New job can start from a 40-cabinet sample kitchen. Signing out forgets the typed client details and the rate card. Jobs and job files from 0.20.0 open in 0.21.0; nothing is deleted or converted. This update is one way: 0.20.0 cannot read the data once 0.21.0 has opened it. With the real Joinr, the rate card and the quote send wait until Joinr's side is live.
+  Version 0.22.0. Client view: an issued revision can be published for the client through Joinr, withdrawn, and the client's answer seen; a staff approval can be recorded in Setouts. A job that was never issued can be deleted. Before updating, export the jobs you care about and download the files of any issued job. Jobs and job files from 0.21.0 open in 0.22.0; nothing is deleted or converted. This update is one way: 0.21.0 cannot read the data once 0.22.0 has opened it. With the real Joinr, publishing for the client waits until Joinr's side is live. Send to Joinr makes a real quote.
 developer: Tenon
 website: https://github.com/devcal1/tenon-setouts
 dependencies: []
