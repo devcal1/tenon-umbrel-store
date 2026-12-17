@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.52"
+version: "0.2.53"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,12 +43,13 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  0.2.52: fixes from a full review of the app. The stock count page saves what you type again (counts
-  typed there since 0.2.27 were not saved). MYOB catch-up takes future due dates, and its invoices no
-  longer count as Not in MYOB. An invoice email that times out can't go twice when you press Send
-  again. Use revision no longer keeps the old revision's materials. Half-typed dates no longer clear
-  saved ones. Many smaller fixes on the job page, board, dashboard, orders and messages. No database
-  change. Refresh the workshop TV after updating.
+  0.2.53: the board reloads itself after an update (refresh the workshop TV by hand one last time).
+  Recording a job as cut takes all its reserved stock off on hand, labelled or not. Crosscuts asks
+  before issuing an invoice that is already past due, or adding the same bank payment twice, and a
+  replacement invoice keeps the Bill to details you typed. A backup that loses its settings now raises
+  an alert. Invoice reminders can't go twice after a timeout. From 0.2.52, if you have not installed it
+  yet: fixes from a full review of the app, including the stock count page (counts typed there since
+  0.2.27 were not saved) and MYOB catch-up due dates. No database change.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
