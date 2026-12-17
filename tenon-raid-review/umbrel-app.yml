@@ -4,7 +4,7 @@ manifestVersion: 1
 id: tenon-raid-review
 category: social
 name: Raid Review
-version: '0.1.0'
+version: '0.2.0'
 tagline: 'Weekly raid reviews, attendance and kill participation'
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-raid-review/icon.svg
 description: >-
@@ -24,7 +24,7 @@ description: >-
   **Install the Joinr Registry app first.** This app's image is served to Umbrel by that app;
   Install and Update fail while it is stopped.
 releaseNotes: >-
-  First version.
+  New look for the raider and admin pages, and reviews now show the battle map of the boss they cover.
 developer: Tenon
 website: https://github.com/devcal1/tenon-umbrel-store
 dependencies: []

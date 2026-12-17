@@ -16,7 +16,7 @@ services:
       - raids
 
   web:
-    image: 127.0.0.1:4930/raid-review:0.1.0@sha256:3578ad8220431c1ccd287f054016ffdd339a0fb832bf0ad90ce6144fc5926b2f
+    image: 127.0.0.1:4930/raid-review:0.2.0@sha256:9198f1a2c8920a660b2986cc2a1c0126907d3b611ff6fbf04c71bf62c71b9398
     restart: on-failure
     stop_grace_period: 30s
     user: '1000:1000'
