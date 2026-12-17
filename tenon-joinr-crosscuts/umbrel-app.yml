@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.50"
+version: "0.2.52"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,12 +43,12 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  0.2.50: the TH Cabinets logo on client invoices. From 0.2.49, if you have not installed it yet:
-  Accounts > Invoices is now four lanes of job cards: Not raised, To send, Sent and Overdue. New MYOB
-  catch-up screen for invoices MYOB already sent. New Accounts > Bank feeds: type in payments and match
-  them to invoices, part payments included. New look for client invoices, with more settings under
-  Users > Business details and a client PO on each job. Invoices stuck waiting on jobs that have a value
-  become due. One database change; the database is backed up first.
+  0.2.52: fixes from a full review of the app. The stock count page saves what you type again (counts
+  typed there since 0.2.27 were not saved). MYOB catch-up takes future due dates, and its invoices no
+  longer count as Not in MYOB. An invoice email that times out can't go twice when you press Send
+  again. Use revision no longer keeps the old revision's materials. Half-typed dates no longer clear
+  saved ones. Many smaller fixes on the job page, board, dashboard, orders and messages. No database
+  change. Refresh the workshop TV after updating.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
