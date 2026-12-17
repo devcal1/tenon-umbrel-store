@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.49"
+version: "0.2.50"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,6 +43,7 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
+  0.2.50: the TH Cabinets logo on client invoices. From 0.2.49, if you have not installed it yet:
   Accounts > Invoices is now four lanes of job cards: Not raised, To send, Sent and Overdue. New MYOB
   catch-up screen for invoices MYOB already sent. New Accounts > Bank feeds: type in payments and match
   them to invoices, part payments included. New look for client invoices, with more settings under
