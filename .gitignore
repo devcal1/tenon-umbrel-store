@@ -39,3 +39,9 @@ tenon-ajd-design-manager/data/**
 tenon-scooch/data/**
 !tenon-scooch/data/**/
 !tenon-scooch/data/**/.gitkeep
+
+# The same rule for Raid Review, whose data directory on a machine that runs it holds the guild link, the
+# Warcraft Logs secret and the tunnel key. Directories and their .gitkeep files only.
+tenon-raid-review/data/**
+!tenon-raid-review/data/**/
+!tenon-raid-review/data/**/.gitkeep

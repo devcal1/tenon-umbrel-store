@@ -1,0 +1,42 @@
+# THIS `id` IS PERMANENT: see umbrel-app-store.yml. Changing it makes Umbrel uninstall the app and
+# delete its data. `version:` is written by raid-review's umbrel/release.sh, with the image line.
+manifestVersion: 1
+id: tenon-raid-review
+category: social
+name: Raid Review
+version: '0.1.0'
+tagline: 'Weekly raid reviews, attendance and kill participation'
+icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-raid-review/icon.svg
+description: >-
+  Imports raid nights from Warcraft Logs, tracks attendance and kill participation, and publishes
+  raid reviews to raiders on a private guild link.
+
+
+  ⚠️ **UNINSTALLING THIS APP DELETES ITS DATA.** Umbrel removes an app's data directory when the app
+  is uninstalled, without asking. Download a backup from the app's Settings first.
+
+
+  **Access:** the admin has no login of its own. Umbrel's login stays in front of it, so keep
+  **Require Umbrel login** switched on. Raiders use a separate, read-only address that answers
+  nothing without the guild link.
+
+
+  **Install the Joinr Registry app first.** This app's image is served to Umbrel by that app;
+  Install and Update fail while it is stopped.
+releaseNotes: >-
+  First version.
+developer: Tenon
+website: https://github.com/devcal1/tenon-umbrel-store
+dependencies: []
+repo: https://github.com/devcal1/tenon-umbrel-store
+support: https://github.com/devcal1/tenon-umbrel-store/issues
+port: 8650
+gallery: []
+path: ''
+defaultUsername: ''
+defaultPassword: ''
+submitter: Tenon
+submission: https://github.com/devcal1/tenon-umbrel-store
+backupIgnore:
+  - data/tunnel
+  - data/tunnel/*

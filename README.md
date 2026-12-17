@@ -1,8 +1,9 @@
 # Tenon — Umbrel community app store
 
 A private-use [Umbrel](https://umbrel.com) community app store holding the apps Tenon runs on its
-own hardware. It contains seven apps: **Joinr Backup**, **Joinr Registry**, **Joinr Finance**,
-**Joinr Crosscuts**, **AJD Design Manager**, **Joinr Setouts Dev** and **Scooch**.
+own hardware. It contains eight apps: **Joinr Backup**, **Joinr Registry**, **Joinr Finance**,
+**Joinr Crosscuts**, **AJD Design Manager**, **Joinr Setouts Dev**, **Scooch** and
+**Raid Review**.
 
 ## ⚠️ Read this first
 
@@ -27,10 +28,13 @@ uninstalled — no prompt, no undo:
   will matter once the app keeps real work.
 - **Scooch**: the photo booth database **and every guest photo**. Copy the app's data folder
   somewhere that is not this server before you uninstall it.
+- **Raid Review**: every raid review, the attendance history and the guild link. Download a backup from
+  the app's Settings before you uninstall it.
 
 For the same reason, **the store id (`tenon`) and every app id (`tenon-joinr-backup`,
 `tenon-joinr-registry`, `tenon-joinr-finance`, `tenon-joinr-crosscuts`,
-`tenon-ajd-design-manager`, `tenon-joinr-setouts-dev`, `tenon-scooch`) are permanent**. Umbrel prefixes every
+`tenon-ajd-design-manager`, `tenon-joinr-setouts-dev`, `tenon-scooch`,
+`tenon-raid-review`) are permanent**. Umbrel prefixes every
 community app's id with its store's id and treats a change to either as uninstall-and-reinstall.
 Renaming one line in this repository would destroy that app's data. The id `tenon-joinr-setouts`
 is reserved for the real Joinr Setouts app, which is not in this store yet; the dev app's id is
@@ -210,6 +214,19 @@ repository.
 - **Data:** `data/postgres`, `data/photos`, `data/backup` and `data/secrets`. ⚠️ Uninstalling the app
   deletes all of it (see above).
 
+### Raid Review
+
+**Raid Review** imports raid nights from Warcraft Logs, tracks attendance and kill participation, and
+publishes raid reviews to a guild's raiders.
+
+- **Access:** the admin has no login of its own, so Umbrel's per-app **Require Umbrel login** must stay
+  **on**. Raiders use a separate read-only port through the app's own Cloudflare Tunnel, and it answers
+  nothing without the guild link.
+- **Where the image comes from:** built on the dev PC and pushed over SSH to the Joinr Registry app on
+  loopback, so that app must be running before you click Install or Update.
+- **Data:** `data/app` (the database and 14 daily copies) and `data/tunnel`. ⚠️ Uninstalling the app
+  deletes all of it (see above).
+
 ## Ports
 
 | Port | App | Notes |
@@ -221,6 +238,7 @@ repository.
 | 4934 | AJD Design Manager | through Umbrel's app proxy; its own login |
 | 4935 | Joinr Setouts Dev | through Umbrel's app proxy, over HTTPS; no login yet |
 | 8640 | Scooch | through Umbrel's app proxy; `/v1/*` and `/health` skip the login |
+| 8650 | Raid Review | Admin, behind Umbrel's login. |
 
 Each was checked against every app manifest of every app store on the device and against the
 host's listeners; joinr-fin's release script re-checks 4930 and 4932 before every release. 4933

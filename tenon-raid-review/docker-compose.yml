@@ -1,0 +1,47 @@
+# Raid Review: weekly raid reviews, attendance and kill participation for one WoW guild.
+# The web image line and `version:` in umbrel-app.yml are written by raid-review's umbrel/release.sh.
+# The image is served by the Joinr Registry app on this server's loopback (127.0.0.1:4930), so THAT
+# APP MUST BE RUNNING before you click Install or Update.
+
+version: '3.7'
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: tenon-raid-review_web_1
+      # The admin has NO login of its own: never add a PROXY_AUTH_WHITELIST or switch Umbrel's login off.
+      APP_PORT: 8650
+    networks:
+      - default
+      - raids
+
+  web:
+    image: 127.0.0.1:4930/raid-review:0.1.0@sha256:3578ad8220431c1ccd287f054016ffdd339a0fb832bf0ad90ce6144fc5926b2f
+    restart: on-failure
+    stop_grace_period: 30s
+    user: '1000:1000'
+    environment:
+      TZ: Australia/Sydney
+    volumes:
+      - ${APP_DATA_DIR}/data/app:/data
+    # NOT on Umbrel's shared network, or any other app's container could open the admin with no login.
+    networks:
+      - raids
+      - edge
+
+  # Public https address for raiders (Cloudflare Tunnel, no router ports opened). Its key and rules
+  # are placed in data/tunnel by raid-review's umbrel/tunnel-setup.sh, never by this repository.
+  # Until that has run, this container just stops and retries; nothing else is affected.
+  tunnel:
+    image: cloudflare/cloudflared:2026.12.0@sha256:cfe98613e211b393c5dd7dfd7adc4d302a16d87d7601b5f193edf343cc1e0254
+    restart: on-failure
+    user: '1000:1000'
+    command: tunnel --no-autoupdate --config /etc/cloudflared/config.yml run
+    volumes:
+      - ${APP_DATA_DIR}/data/tunnel:/etc/cloudflared:ro
+    networks:
+      - edge
+
+networks:
+  raids: {}
+  edge: {}
