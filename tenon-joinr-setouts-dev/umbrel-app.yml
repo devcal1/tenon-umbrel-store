@@ -20,7 +20,7 @@ manifestVersion: 1
 id: tenon-joinr-setouts-dev
 category: developer
 name: Joinr Setouts Dev
-version: '0.22.0'
+version: '0.23.0'
 tagline: Development build of Joinr Setouts
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-setouts-dev/icon.svg
@@ -39,7 +39,7 @@ description: >-
   must stay off. Connecting it to Joinr the first time needs the password umbrelOS shows for this
   app.
 releaseNotes: >-
-  Version 0.22.0. Client view: an issued revision can be published for the client through Joinr, withdrawn, and the client's answer seen; a staff approval can be recorded in Setouts. A job that was never issued can be deleted. Before updating, export the jobs you care about and download the files of any issued job. Jobs and job files from 0.21.0 open in 0.22.0; nothing is deleted or converted. This update is one way: 0.21.0 cannot read the data once 0.22.0 has opened it. With the real Joinr, publishing for the client waits until Joinr's side is live. Send to Joinr makes a real quote.
+  Version 0.23.0. Standards revision 12: a hardware catalogue with suppliers and codes, drawer drilling and holes, more DTC sizes, Blum Antaro and drawer systems of the workshop's own. Benchtops can be drawn on the plan. Supplier codes on the cut list. A lost answer followed by Cancel and a new send no longer makes a second quote. Before updating, export the jobs you care about and download the files of any issued job. Jobs already drawn stay on their standards and get drawer holes only once moved to revision 12 in the Room panel. Going back to 0.22.0: jobs made or moved onto revision 12 will not open until 0.23.0 is back; nothing is lost. Send to Joinr makes a real quote.
 developer: Tenon
 website: https://github.com/devcal1/tenon-setouts
 dependencies: []
