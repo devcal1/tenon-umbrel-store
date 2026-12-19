@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.55"
+version: "0.2.56"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,11 +43,10 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  0.2.55: pages load faster, above all over Tailscale. Reload the workshop TV once after updating.
-  Copies made before an employee merge now go into the encrypted nightly backup, and the loose copy
-  is then removed. From 0.2.54: the board takes only jobs already in Crosscuts (make new ones with New
-  job, or from Joinr), money shows to the cent, and Supplier accounts has a Monthly suppliers list
-  that every month starts from. One database change, backed up first.
+  0.2.56: the Photos page has a Finished / All / WIP slider and always opens on Finished. Tags and
+  counts follow it. Photo admin can mark photos Finished or WIP. Photos added from End of shift are
+  now WIP; every photo already in Crosscuts stays Finished. Both pages load photos as you scroll.
+  One database change, backed up first.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
