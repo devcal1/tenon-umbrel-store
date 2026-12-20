@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.61"
+version: "0.2.62"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,13 +43,12 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  0.2.61 (with 0.2.60): simpler pages and menus. A department name only opens its list, with Notes
-  last. Availability is now Scheduling > Leave. The stock counts and To reserve are one Stock page,
-  the three Photos pages are one, and Users and Employees are one People page. The job page holds
-  what the project page did. Orders opens on what to order from each supplier, late items first.
-  Invoices has three views, including Payments and overdue. Settings lists every automatic message
-  with a switch only the owner can change. People who can only look at the board no longer see its
-  editing buttons. Old addresses still work. No database change.
+  0.2.62: the workshop clock. Staff clock in and out on the workshop tablets: tap your name, then
+  your own 4-digit PIN; lunch is chosen at clock-out and times round to the nearest 15 minutes.
+  Clock times fill Start, Finish and Lunch on the pay run for Accounts to check, and a forgotten
+  clock-out is flagged and must be checked before the pay run can be finalised. PINs are set on
+  each person's People file. The tablets use their own Workshop clock login. Two database changes
+  (clock punches and PINs, and the new role); a backup is taken first and no stored row changes.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
