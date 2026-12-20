@@ -20,7 +20,7 @@ manifestVersion: 1
 id: tenon-joinr-setouts-dev
 category: developer
 name: Joinr Setouts Dev
-version: '0.24.0'
+version: '0.25.0'
 tagline: Development build of Joinr Setouts
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-setouts-dev/icon.svg
@@ -39,7 +39,7 @@ description: >-
   must stay off. Connecting it to Joinr the first time needs the password umbrelOS shows for this
   app.
 releaseNotes: >-
-  Version 0.24.0. Before updating, export the jobs you care about and download the files of any issued job. After this update Setouts cannot go back to 0.23.0: the older version will not open the data. Nothing is lost going forward. New: the job is nested onto real sheets on the Production tab, with a Nested sheets PDF; grain matching, vertical or horizontal; real sheet counts in the cut list and the guide price, so prices move, mostly down; a picture of each piece in the cut list. Standards revision 13: long kickboards are cut in equal lengths. Take it on the Standards tab, then move jobs already started in the Room panel; a job made or moved onto it opens in 0.24.0 only. Nothing here is a program for the machine. Send to Joinr makes a real quote.
+  Version 0.25.0. Before updating, export the jobs you care about and download the files of any issued job, then close Setouts on every PC. Nothing stored changes, and jobs open as they do now; a job in which a drawer's size was chosen cannot be opened by an older version. New: part labels with a code, printed from an issued revision; assembly sheets, one or two cabinets a page; one drawer's runner length and box height chosen by hand; the supplier's list loaded on the Hardware page and searched; two people changing one list both keep their changes. No label has been printed on a label printer yet, so print one and check it before any go to the floor. The square metres of an L-shaped benchtop are counted too high, so price those tops by the piece or check the line. Nothing here is a program for the machine. Send to Joinr makes a real quote.
 developer: Tenon
 website: https://github.com/devcal1/tenon-setouts
 dependencies: []
