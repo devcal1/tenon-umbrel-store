@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.59"
+version: "0.2.61"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,11 +43,13 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  0.2.59: Accounts > Invoices is now the only place to make, issue, send and resend invoices. Overdue
-  client invoices is now Overdue Invoices, a report with Bank feeds built in: type a payment, pick the
-  matching invoice and confirm. A job's Invoices tab lists what is issued, with future ones in grey, and
-  a part can be set in dollars. The final invoice makes up the difference if the job value changes. No
-  database change.
+  0.2.61 (with 0.2.60): simpler pages and menus. A department name only opens its list, with Notes
+  last. Availability is now Scheduling > Leave. The stock counts and To reserve are one Stock page,
+  the three Photos pages are one, and Users and Employees are one People page. The job page holds
+  what the project page did. Orders opens on what to order from each supplier, late items first.
+  Invoices has three views, including Payments and overdue. Settings lists every automatic message
+  with a switch only the owner can change. People who can only look at the board no longer see its
+  editing buttons. Old addresses still work. No database change.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
