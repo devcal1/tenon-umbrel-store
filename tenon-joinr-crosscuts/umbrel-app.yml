@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.57"
+version: "0.2.58"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,10 +43,9 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  0.2.57: photos from End of shift and from a job's page now wait on Photos > To approve before they
-  reach photo search. They still show on the job at once. The local AI machine can tag them: set its
-  address at the foot of that page and press Save and test. Photos wait while that machine is off.
-  Every photo already in Crosscuts stays approved. One database change, backed up first.
+  0.2.58: the Send invoice window can attach up to 10 of the job's photos, or add new ones. Clients
+  get smaller copies without location data, and the email history says how many went. The tagging
+  machine on Photos > To approve can now be a Tailscale address. One database change, backed up first.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
