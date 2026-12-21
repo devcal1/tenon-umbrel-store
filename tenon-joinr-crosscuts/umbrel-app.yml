@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.63"
+version: "0.2.65"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,10 +43,12 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  0.2.63: admins can delete a job from its More menu, when nothing real is attached. If the job has
-  issued invoices, photos, orders, board rows, notes or the like, it lists them and offers Archive or
-  Merge instead. Unissued invoices Crosscuts made by itself go with the job. A deleted job's number
-  is never used again. No database change.
+  0.2.65 (with 0.2.64): when a job has Changed in Joinr, choose Job or Joinr for each difference
+  (value, site, phone, sheets, materials and more), starting on Joinr, instead of only acknowledging.
+  Taking Joinr's value or materials moves the job onto the new revision and lifts the hold on
+  ordering and invoicing. A "Choose which is right" line stays while the job and Joinr differ.
+  On MYOB catch-up, one-click Paid records a part as paid with its suggested amount (dates not
+  known), and Archive job archives a job from that page. No database change.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
