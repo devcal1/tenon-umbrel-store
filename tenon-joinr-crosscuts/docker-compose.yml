@@ -26,7 +26,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/devcal1/crosscuts-web:0.2.66@sha256:00a2bf2f15e0a6689918c48004c1c541627a7476f1415a413d09b56c6de1c017
+    image: ghcr.io/devcal1/crosscuts-web:0.2.67@sha256:897db5931f5f524ca62f1dfe5b296ead9de34ec34894337eee1b66d9e2a6bfed
     restart: on-failure
     # Under ${APP_DATA_DIR}/data the app keeps its three directories. NEVER mount anything at
     # /app/db inside the container: that is source code. The data lives at /data/*.

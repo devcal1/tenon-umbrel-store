@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.66"
+version: "0.2.67"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,11 +43,11 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  0.2.66: an issued invoice with nothing paid, sent or not, can be un-issued from its window. It goes
-  back to a draft you can correct, keeps its number, and is issued again under the same number. The
-  job's stage is left alone, an Entered in MYOB tick is cleared with a reminder to fix MYOB, and
-  overdue reminders start again from the first. The MYOB catch-up page is removed; invoices already
-  recorded from MYOB stay. No database change.
+  0.2.67: on Supplier accounts, a supplier line can be moved down to Individual invoices (Move to
+  individual invoices, on the open line) with its amount, ticks, note and file; the supplier comes
+  off Monthly suppliers from then on. Make a supplier account on an individual invoice now also
+  moves it back to a supplier already on file, and a repeating invoice stops repeating. No
+  database change.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
