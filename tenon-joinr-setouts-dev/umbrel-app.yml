@@ -20,7 +20,7 @@ manifestVersion: 1
 id: tenon-joinr-setouts-dev
 category: developer
 name: Joinr Setouts Dev
-version: '0.26.0'
+version: '0.27.0'
 tagline: Development build of Joinr Setouts
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-setouts-dev/icon.svg
@@ -39,7 +39,7 @@ description: >-
   must stay off. Connecting it to Joinr the first time needs the password umbrelOS shows for this
   app.
 releaseNotes: >-
-  Version 0.26.0. Before updating, export the jobs you care about and download the files of any issued job, then close Setouts on every PC. A page left open does not say to reload this time, and shows the old square metres until it is reloaded. Nothing stored changes, and jobs open as they do now. The square metres of an L-shaped benchtop are now right, and those of any top that is not a plain rectangle. A revision issued before this update keeps its old figure, so issue that job again before you price it by the square metre or send it. A mitred kickboard or bulkhead says on its label which end to mitre by hand. No label has been printed on a label printer yet, so print one and check it before any go to the floor. Nothing here is a program for the machine, so make those in Mozaik as now. Send to Joinr makes a real quote.
+  Version 0.27.0. Before updating, export the jobs you care about and download the files of any issued job, then close Setouts on every PC. This update is one way: the old version cannot open your data after it. A page left open is turned away until it is reloaded. Jobs already started stay on their standards and get no gcode: move the job to the new standards, then issue it again, choosing each board's cutter under Boards first. gcode can be downloaded once the machine's readings are typed on the Machine tab, as a zip for a lot or one sheet alone, and each sheet's cutting can be played back on the screen. 18 mm coloured board is cut by T2 in three passes. Each board's short code is now part of each gcode file's name. Rooms can be ticked over the sheets, and rooms added to an issue later as a lot of their own. No gcode from Setouts has been cut on the machine yet: keep making the machine's gcode in Mozaik until the first sheet is cut with you there. Send to Joinr makes a real quote.
 developer: Tenon
 website: https://github.com/devcal1/tenon-setouts
 dependencies: []
