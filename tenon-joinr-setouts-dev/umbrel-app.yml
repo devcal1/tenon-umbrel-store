@@ -20,7 +20,7 @@ manifestVersion: 1
 id: tenon-joinr-setouts-dev
 category: developer
 name: Joinr Setouts Dev
-version: '0.27.0'
+version: '0.28.0'
 tagline: Development build of Joinr Setouts
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-setouts-dev/icon.svg
@@ -39,7 +39,7 @@ description: >-
   must stay off. Connecting it to Joinr the first time needs the password umbrelOS shows for this
   app.
 releaseNotes: >-
-  Version 0.27.0. Before updating, export the jobs you care about and download the files of any issued job, then close Setouts on every PC. This update is one way: the old version cannot open your data after it. A page left open is turned away until it is reloaded. Jobs already started stay on their standards and get no gcode: move the job to the new standards, then issue it again, choosing each board's cutter under Boards first. gcode can be downloaded once the machine's readings are typed on the Machine tab, as a zip for a lot or one sheet alone, and each sheet's cutting can be played back on the screen. 18 mm coloured board is cut by T2 in three passes. Each board's short code is now part of each gcode file's name. Rooms can be ticked over the sheets, and rooms added to an issue later as a lot of their own. No gcode from Setouts has been cut on the machine yet: keep making the machine's gcode in Mozaik until the first sheet is cut with you there. Send to Joinr makes a real quote.
+  Version 0.28.0. Before updating, export the jobs you care about and download the files of any issued job, then close Setouts on every PC, and reload it after the update: a page left open keeps the old screens until it is reloaded. Going back to 0.27.0 is not clean: a job made or moved onto the new standards (revision 15) will not open there, and once the workshop has taken revision 15 the Standards tab will not load there, until 0.28.0 is back. Nothing is lost. The Machine tab opens locked with the readings you saved: only the workshop's owner can change them, with Change, and each change is listed before it is saved. New on the Standards tab with revision 15: a fingerpull rail can run on past a dishwasher (off until you turn it on), and a thin under panel can be set back. A wall under panel thinner than the doors is now let through where there is a board with the doors' edge tape. The gcode download no longer holds the server up. No gcode from Setouts has been cut on the machine yet: keep making the machine's gcode in Mozaik until the first sheet is cut with you there. Send to Joinr makes a real quote.
 developer: Tenon
 website: https://github.com/devcal1/tenon-setouts
 dependencies: []
