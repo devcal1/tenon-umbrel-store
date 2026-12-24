@@ -20,7 +20,7 @@ manifestVersion: 1
 id: tenon-joinr-setouts-dev
 category: developer
 name: Joinr Setouts Dev
-version: '0.28.0'
+version: '0.29.0'
 tagline: Development build of Joinr Setouts
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-setouts-dev/icon.svg
@@ -39,7 +39,7 @@ description: >-
   must stay off. Connecting it to Joinr the first time needs the password umbrelOS shows for this
   app.
 releaseNotes: >-
-  Version 0.28.0. Before updating, export the jobs you care about and download the files of any issued job, then close Setouts on every PC, and reload it after the update: a page left open keeps the old screens until it is reloaded. Going back to 0.27.0 is not clean: a job made or moved onto the new standards (revision 15) will not open there, and once the workshop has taken revision 15 the Standards tab will not load there, until 0.28.0 is back. Nothing is lost. The Machine tab opens locked with the readings you saved: only the workshop's owner can change them, with Change, and each change is listed before it is saved. New on the Standards tab with revision 15: a fingerpull rail can run on past a dishwasher (off until you turn it on), and a thin under panel can be set back. A wall under panel thinner than the doors is now let through where there is a board with the doors' edge tape. The gcode download no longer holds the server up. No gcode from Setouts has been cut on the machine yet: keep making the machine's gcode in Mozaik until the first sheet is cut with you there. Send to Joinr makes a real quote.
+  Version 0.29.0. THIS UPDATE IS ONE WAY: after it 0.28.0 and 0.27.0 will not open the workshop's data. BEFORE UPDATING: see Live on each job, export the jobs you care about, download the files of any issued job, close Setouts on every PC, then stop the app, copy its data folder's workshops folder to a place outside the app, and start it again. Setouts keeps no copy of its own. That copy is the way back; each PC that opened Setouts after the update must also delete its stored Setouts data in Chrome before Setouts is opened again, or it sends its newer changes back in. Without the copy, going back means the old version with nothing in it but the job files you exported: no issued revisions, standards, boards, machine readings, letterhead, pricing, decor images, library, Versions, supplier's list, or record of what was sent to Joinr and approved. Never uninstall the app to go back: that deletes its data. Nothing is lost going forward, and a page left open is turned away until it is reloaded. New: the Render tab, with saved views and photoreal stills in daylight, studio or evening light; a still ticked for the client goes in the client pack of the next issue, and the Issue box says which. The time left on a still can read low. The gcode is 0.28.0's. No gcode from Setouts has been cut on the machine yet: keep making the machine's gcode in Mozaik until the first sheet is cut with you there. Send to Joinr makes a real quote.
 developer: Tenon
 website: https://github.com/devcal1/tenon-setouts
 dependencies: []
