@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-finance
 category: finance
 name: Joinr Finance
-version: '1.4.1'
+version: '1.5.0'
 tagline: 'Personal wealth tracker: net worth, investments, cash flow, super and FIRE'
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-finance/icon.svg
@@ -70,13 +70,12 @@ description: >-
   **Install the Joinr Registry app first.** This app's image is built on this server and served
   to Umbrel by that app; Install and Update fail while it is stopped.
 releaseNotes: >-
-  **1.4.1: denser web pages.** More fits on a wide screen without scrolling sideways. Settings
-  has one Save bar for the whole page. Property shows the loan facts beside its charts. The
-  investment pages show six summary tiles across, with the allocation beside the holdings on wide
-  screens. Net Worth, Cash and Budget use two or three columns on wide screens, and Cash groups
-  its accounts in one table beside the balance history. Narrow screens and the phone app are
-  unchanged. Nothing changes in the database (no migration), so no pre-update backup is taken and
-  going back to 1.4.0 is safe.
+  **1.5.0: a new look for every page.** Each page opens with one sentence and up to four cards,
+  with the full tables below. Month tables show the latest 12 with Show all. The dashboard and
+  investment pages are new, with recent performance for each ETF. Price history over 12 months
+  starts filling after this update; crypto can take up to two days. The phone app is unchanged.
+  Nothing changes in the database (no migration), so no pre-update backup is taken and going back
+  to 1.4.1 is safe.
 developer: Tenon
 website: https://github.com/devcal1/joinr-fin
 dependencies: []
