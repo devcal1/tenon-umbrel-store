@@ -2,7 +2,7 @@
 
 A private-use [Umbrel](https://umbrel.com) community app store holding the apps Tenon runs on its
 own hardware. It contains eight apps: **Joinr Backup**, **Joinr Registry**, **Joinr Finance**,
-**Joinr Crosscuts**, **AJD Design Manager**, **Joinr Setouts Dev**, **Scooch** and
+**Joinr Crosscuts**, **AJD Design Manager**, **Joinr Setouts**, **Scooch** and
 **Raid Review**.
 
 ## ⚠️ Read this first
@@ -22,10 +22,9 @@ uninstalled — no prompt, no undo:
 - **AJD Design Manager**: the practice database, every uploaded image **and the app's own nightly
   backups, which live inside the same folder**. Copy the app's data folder somewhere that is not
   this server before you uninstall it.
-- **Joinr Setouts Dev**: its data folder, which today holds only the data's schema version and
-  the marker recording the app's first start. Losing them costs nothing that matters yet — a
-  reinstall writes both again, with a new first-start date — but it is still a deletion, and it
-  will matter once the app keeps real work.
+- **Joinr Setouts** (id `tenon-joinr-setouts-dev`): **every job, issued revision and setting of the
+  workshop**. Never uninstall it, and never change its id. Copy the app's data folder somewhere
+  that is not this server first if it ever has to go.
 - **Scooch**: the photo booth database **and every guest photo**. Copy the app's data folder
   somewhere that is not this server before you uninstall it.
 - **Raid Review**: every raid review, the attendance history and the guild link. Download a backup from
@@ -174,29 +173,28 @@ digest.
 - **Data:** `data/` holds `ajd.db` (and its `-wal`/`-shm` files), `uploads/` and `backups/`.
   ⚠️ Uninstalling the app deletes all of it (see above).
 
-### Joinr Setouts Dev
+### Joinr Setouts
 
-**Joinr Setouts Dev** is the development build of Joinr Setouts, the joinery design program. It is
-for trying builds on this Umbrel beside the real app, which does not exist yet; the real app will
-have its own id and its own data. Its source is the private `devcal1/tenon-setouts` repository,
+**Joinr Setouts** is the joinery design program. It is the workshop's own app and holds its real
+jobs; there is no second app. Its id, `tenon-joinr-setouts-dev`, never changes. Its source is the private `devcal1/tenon-setouts` repository,
 whose CI builds the image (amd64 only) and publishes it to GitHub Container Registry as the public
 package `ghcr.io/devcal1/tenon-joinr-setouts`; the compose file here pins it by tag **and**
 digest.
 
-- **What it does today:** it shows a placeholder page with the app version. `/api/health` reports
-  the version, the schema version of its data and the first-start marker (the version and time of
+- **What it does:** its release notes are in `umbrel-app.yml`. `/api/health` reports the version,
+  the schema version of its data and the first-start marker (the version and time of
   the app's first start). Nothing else is built yet.
 - **HTTPS:** the manifest sets `requiresHttps: true`, so the dashboard's Open button opens it over
   HTTPS. umbrelOS 2 carries plain HTTP and TLS on the same app port, with a certificate from its
   own local certificate authority, so the browser warns until that authority's certificate is
   installed on the PC.
-- **Access:** it will do its own sign-in, so Umbrel's login is switched off in front of it
+- **Access:** it does its own sign-in, through Joinr, so Umbrel's login is switched off in front of it
   (`PROXY_AUTH_ADD: "false"`, no whitelist). Umbrel's per-app **Require Umbrel login** toggle must
   stay **off**: on umbrelOS 2.0 it overrides the compose file and would put a second login in
-  front of the app's own. **Today nothing is in front of it:** sign-in is not built yet, so anyone
-  who can reach port 4935 sees the placeholder page.
+  front of the app's own.
 - **Data:** `data/` holds `schema-version.json` and `first-start.json`, both written on first
-  start. ⚠️ Uninstalling the app deletes it (see above); today that loses only those two files.
+  start, and `workshops/`, which holds every job, issued revision and setting.
+  ⚠️ Uninstalling the app deletes all of it (see above).
 
 ### Scooch
 
@@ -236,7 +234,7 @@ publishes raid reviews to a guild's raiders.
 | 4932 | Joinr Finance | through Umbrel's app proxy |
 | 4933 | Joinr Crosscuts | through Umbrel's app proxy; its own login |
 | 4934 | AJD Design Manager | through Umbrel's app proxy; its own login |
-| 4935 | Joinr Setouts Dev | through Umbrel's app proxy, over HTTPS; no login yet |
+| 4935 | Joinr Setouts | through Umbrel's app proxy, over HTTPS; signs in through Joinr |
 | 8640 | Scooch | through Umbrel's app proxy; `/v1/*` and `/health` skip the login |
 | 8650 | Raid Review | Admin, behind Umbrel's login. |
 
@@ -298,7 +296,7 @@ tenon-joinr-setouts-dev/
 carries only manifests, compose files, icons and empty data skeletons. Joinr Backup's source lives
 in a private repository and its image is published to GitHub Container Registry, pinned here by
 digest. Joinr Crosscuts' and AJD Design Manager's sources are public and their images are
-published to GitHub Container Registry, pinned here by digest. Joinr Setouts Dev's source is
+published to GitHub Container Registry, pinned here by digest. Joinr Setouts' source is
 private (`devcal1/tenon-setouts`) but its image is public on GitHub Container Registry, pinned
 here by digest. Joinr Finance's source is public and its image never leaves the Umbrel. Joinr
 Registry runs the Distribution project's `registry` image from Docker Hub, pinned here by digest.
@@ -349,7 +347,7 @@ Registry runs the Distribution project's `registry` image from Docker Hub, pinne
    `releaseNotes:` — **an update Umbrel never offers is an update nobody gets**.
 4. Push. Umbrel polls for changes roughly every five minutes. Then click Update.
 
-### Joinr Setouts Dev
+### Joinr Setouts
 
 1. In tenon-setouts, bump `version` in the root `package.json` (every app-code change is a new
    version, and CI refuses one on `main` without a bump), then merge to `main`. CI publishes the

@@ -1,7 +1,6 @@
-# THIS `id` IS A DEV ID. It is NOT the permanent `tenon-joinr-setouts`, which this stage does not
-# create. The dev app has its own id and its own data, separate from the real app's, so builds can be
-# tried and thrown away. Umbrel still treats a change of app id (or of the store id it is prefixed
-# with) as uninstall-and-reinstall, and UNINSTALLING DELETES THIS APP'S DATA DIRECTORY without
+# THIS `id` ENDS IN `-dev` AND IS PERMANENT. It is the workshop's actual app and holds its real jobs
+# (the owner, 27 Dec 2026): there is no second app. Only `name:` may
+# change. Umbrel treats a change of app id (or of the store id it is prefixed with) as uninstall-and-reinstall, and UNINSTALLING DELETES THIS APP'S DATA DIRECTORY without
 # asking.
 #
 # EVERY REQUIRED FIELD IS FILLED, as in tenon-joinr-crosscuts/umbrel-app.yml (the required set is
@@ -19,14 +18,14 @@
 manifestVersion: 1
 id: tenon-joinr-setouts-dev
 category: developer
-name: Joinr Setouts Dev
-version: '0.31.0'
-tagline: Development build of Joinr Setouts
+name: Joinr Setouts
+version: '0.32.0'
+tagline: Joinery design program
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-setouts-dev/icon.svg
 description: >-
-  The development build of Joinr Setouts, the joinery design program. It is used to try builds
-  before they are released as the real app, and it has its own data, separate from the real app's.
+  Joinr Setouts, the joinery design program. This is the workshop's own app and holds its real
+  jobs, although its id still ends in `-dev`: the id never changes.
 
 
   ⚠️ **UNINSTALLING THIS APP DELETES ITS DATA.** Umbrel removes an app's data directory when the
@@ -39,7 +38,7 @@ description: >-
   must stay off. Connecting it to Joinr the first time needs the password umbrelOS shows for this
   app.
 releaseNotes: >-
-  Version 0.31.0. THIS UPDATE IS ONE WAY: after it 0.30.0 and older will not open the workshop's data. BEFORE UPDATING: see Live on each job, then close Setouts on every PC. Setouts keeps no copy of its own: going back means a copy of the data folder's workshops folder made before the update, or starting with nothing (no jobs, issued revisions, standards, boards, machine readings, letterhead, pricing, decor images, library, supplier's list or stills). Before any older Setouts is opened, each PC that opened this one must also delete its stored Setouts data in Chrome. Never uninstall the app to go back: that deletes its data. Nothing is lost going forward, and a page left open is turned away until it is reloaded. New: Share with the client, on a revision's row on the Drawings tab, in place of Publish; the client's comments, photos and answers come to the Client tab, each conversation in its own window, with their pins in the 3D. SHARING IS REAL: a share sends Joinr's email to everyone it invites, and one pressed while Joinr can't be reached waits and goes by itself, emails and all. Press it only for the live check, with your own email alone, until the list agreed with Joinr is done. A board with a different decor on each side now says which is up and which is down on the cut list, the labels and the CSV. The gcode is 0.30.0's. No gcode from Setouts has been cut on the machine yet: keep making the machine's gcode in Mozaik until the first sheet is cut with you there. Send to Joinr makes a real quote.
+  Version 0.32.0. THIS UPDATE IS ONE WAY: after it 0.31.0 and older will not open the workshop's data. The update wipes nothing: every job, revision and setting stays. BEFORE UPDATING: see Live on each job, close Setouts on every PC, and have a copy of the data folder's workshops folder made and checked. The way back is that copy, and everything done after it is lost. Before any older Setouts is opened, each PC that opened this one must also delete its stored Setouts data in Chrome, and that deletes every video and 360° still on that PC not yet saved to a file. Never uninstall the app: that deletes its data. A page left open is turned away until it is reloaded. The app is now shown as Joinr Setouts; it is the same app with the same data. New: walkthroughs, on the Render tab: draw the camera's way on the room's plan, watch the preview, then Make video. Make 360° still, on the picture's top-right corner; look round in it in the Gallery. VIDEOS AND 360° STILLS ARE KEPT ON THE PC THAT MADE THEM, in Chrome, until you press Save: clearing Chrome's data deletes unsaved ones. Neither goes to Joinr or into the client pack. On the Client tab, Record an approval beside an older yes, or on a room never shared; the jobs list has a Client column. SHARING IS REAL: a share sends Joinr's email to everyone it invites. Press it only for the live check, with your own email alone, until the list agreed with Joinr is done. The gcode is 0.31.0's. No gcode from Setouts has been cut on the machine yet: keep making the machine's gcode in Mozaik until the first sheet is cut with you there. Send to Joinr makes a real quote.
 developer: Tenon
 website: https://github.com/devcal1/tenon-setouts
 dependencies: []
