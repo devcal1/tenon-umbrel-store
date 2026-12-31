@@ -25,7 +25,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/devcal1/tenon-joinr-setouts:0.34.0@sha256:2ce87a5a39c3451ac1cfe0a3f0cc0ca4e0179337eb3817f00908198fc523eb85
+    image: ghcr.io/devcal1/tenon-joinr-setouts:0.35.0@sha256:a4eb8e52e19015a8f8e4ab3383a8698b975eafdc9c0bf240d73757c65d59cb8e
     restart: on-failure
     environment:
       # The setup code: the password umbrelOS shows for this app (deterministicPassword in
