@@ -18,7 +18,7 @@ manifestVersion: 1
 id: tenon-joinr-crosscuts
 category: files
 name: Joinr Crosscuts
-version: "0.2.71"
+version: "0.2.72"
 tagline: Operations hub for TH Cabinets
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-crosscuts/icon.svg
@@ -43,10 +43,11 @@ description: >-
   **First run:** open `/setup.html` on this app's port (4933) to create the first admin account.
   The page stops working as soon as any user exists.
 releaseNotes: >-
-  0.2.71: pages open about three times faster, and about 30 fixes across the board, pay runs,
-  invoices, orders and stock, jobs, photos and messages. Import a folder in Photo admin works again.
-  After updating, reload any open pay run and check it for clocked days left blank. Includes 0.2.70:
-  on Supplier accounts, each month's heading stays in view while you scroll. No database change.
+  0.2.72: finishing a count now allows for boards cut, and stock delivered, after the number was
+  typed. A material line changed after it was ordered shows in orange on the job and on the order.
+  Changing a recurring task's start date removes its untouched task for the old date. A small
+  database addition; no existing records change. If you are coming from before 0.2.71: pages open
+  about three times faster; reload any open pay run and check it for clocked days left blank.
 developer: Tenon
 website: https://github.com/devcal1/joinr-crosscuts
 dependencies: []
