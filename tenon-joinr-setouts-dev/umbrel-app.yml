@@ -19,7 +19,7 @@ manifestVersion: 1
 id: tenon-joinr-setouts-dev
 category: developer
 name: Joinr Setouts
-version: '0.35.0'
+version: '0.36.0'
 tagline: Joinery design program
 # `main`, as tenon-joinr-backup's comment explains: a raw.githubusercontent URL names a branch.
 icon: https://raw.githubusercontent.com/devcal1/tenon-umbrel-store/main/tenon-joinr-setouts-dev/icon.svg
@@ -38,7 +38,7 @@ description: >-
   must stay off. Connecting it to Joinr the first time needs the password umbrelOS shows for this
   app.
 releaseNotes: >-
-  Version 0.35.0. THIS UPDATE IS ONE WAY: after it 0.34.0 and older will not open the workshop's data. The update wipes nothing: every job, revision and setting stays. The only way back is a copy of the data folder's workshops folder made before the update; without one there is none. BEFORE UPDATING: see Live on each job and close Setouts on every PC. Never uninstall the app: that deletes its data. A page left open is turned away until it is reloaded; nothing typed on it is lost. New: appliance housings. A rangehood cabinet with a space for the rangehood and its duct, a dishwasher door panel that stands in the run with the benchtop over it, and a housing for a fridge or a fridge and freezer. A dishwasher inside its panel, or a fridge inside its housing, no longer reads a false minus in the Left and Right gap. Check the fridge's fitting guide: the housing takes its air in through a 16.2 mm slot behind its bottom. 0.34.0 will not import a job file from 0.35.0 if the job is on standards revision 17, or if it holds a rangehood cabinet, a dishwasher panel or a fridge housing. SHARING IS REAL: a share sends Joinr's email to everyone it invites. Press it only for the live check, with your own email alone, until the list agreed with Joinr is done. No gcode from Setouts has been cut on the machine yet: keep making the machine's gcode in Mozaik until the first sheet is cut with you there. Send to Joinr makes a real quote.
+  Version 0.36.0. THIS UPDATE IS ONE WAY: after it 0.35.0 and older will not open the workshop's data. The update wipes nothing: every job, revision and setting stays. The only way back is a copy of the data folder's workshops folder made before the update; without one there is none. BEFORE UPDATING: see Live on each job and close Setouts on every PC. Never uninstall the app: that deletes its data. A page left open is turned away until it is reloaded; nothing typed on it is lost. New: a bin drawer cabinet, with a Pull-out bin line in the quote that goes to Joinr at $0 until it is mapped on the Pricing tab; the bin is bought and fitted by hand. A fridge or freezer placed over its housing snaps into its space, and there is a 560 wide card for each. The fridge housing's bottom now stops short of the back and leaves a 66.2 mm slot for air; a job made before keeps its full-depth bottom until Review move is pressed in its Room panel. The elevations measure each housing and the dishwasher panel whole. 0.35.0 will not import a job file from 0.36.0 if the job is on standards revision 18. SHARING IS REAL: a share sends Joinr's email to everyone it invites. Press it only for the live check, with your own email alone, until the list agreed with Joinr is done. No gcode from Setouts has been cut on the machine yet: keep making the machine's gcode in Mozaik until the first sheet is cut with you there. Send to Joinr makes a real quote.
 developer: Tenon
 website: https://github.com/devcal1/tenon-setouts
 dependencies: []
